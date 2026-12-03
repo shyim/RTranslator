@@ -70,6 +70,15 @@ android {
         buildConfig true
     }
 
+    // AGP 8.2 does not 16 KB zip-align uncompressed native libraries. On a 16 KB
+    // device such as the Xiaomi 15T Pro, that makes PackageManager reject the APK
+    // with "App not installed". Compressing the libraries avoids that check.
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging true
+        }
+    }
+
     buildTypes {
         debug {
             minifyEnabled false
