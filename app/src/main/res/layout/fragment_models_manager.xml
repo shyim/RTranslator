@@ -145,7 +145,7 @@
                             app:layout_constraintStart_toEndOf="@+id/radioHY"
                             app:layout_constraintTop_toTopOf="parent"
                             app:modelDescription="@string/description_model_hy"
-                            app:modelSize="1790"
+                            app:modelSize="1924"
                             app:modelTitle="@string/quality" />
                     </androidx.constraintlayout.widget.ConstraintLayout>
                     <androidx.constraintlayout.widget.ConstraintLayout

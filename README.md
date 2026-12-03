@@ -70,7 +70,7 @@ If you have a GitHub account and want to be notified when a new release comes ou
 The 3.0 version of RTranslator is currently funded through the [NGI Mobifree Fund](https://nlnet.nl/mobifree), a fund established by [NLnet](https://nlnet.nl).
 
 Main changes of this version:
-- The NLLB translation model has been replaced with the option to choose between: Mozilla Bergamot models, Madlad 400 3B, and Hy-MT3-1.8B. Hy-MT3 supports 102 languages and uses the same on-device ONNX runtime as HY-MT1.5.
+- The NLLB translation model has been replaced with the option to choose between: Mozilla Bergamot models, Madlad 400 3B, and Hy-MT3-1.8B. Hy-MT3 supports 102 languages and runs on-device as an int8 ONNX export of [tencent/Hy-MT3-1.8B](https://huggingface.co/tencent/Hy-MT3-1.8B).
 - MLKit has been replaced with open-source alternatives ([FastText](https://github.com/facebookresearch/fasttext) and [Lingua](https://github.com/pemistahl/lingua)), making RTranslator 100% open source.
 - Various techniques have been added to improve translation quality, including: beam search, multilingual dictionaries, Tatoeba integration, and more.
 - The final version of the app will be released on Play Store and F-Droid.

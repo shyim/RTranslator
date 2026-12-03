@@ -379,17 +379,16 @@ public class Global extends Application implements DefaultLifecycleObserver {
     }
 
     public DownloadGroupInfo getHyMtDownloadInfo(){
-        // Hy-MT3-1.8B uses the same HunYuanDenseV1 graph, vocabulary, and chat tokens as HY-MT1.5-1.8B,
-        // so it is loaded from the same ONNX package (model_int8_final.onnx + tokenizer.json).
-        // Replace HY-MT.zip with an int8 export of tencent/Hy-MT3-1.8B to serve the new weights.
+        // Int8 ONNX export of tencent/Hy-MT3-1.8B (HunYuanDenseV1, KV cache).
+        // The archive extracts to Translation/HY-MT3/ so an older HY-MT1.5 folder is not reused.
         String downloadFolder = getFilesDir().getAbsolutePath();
-        String baseUrl = "https://github.com/niedev/OnnxModelsEnhancer/releases/download/v1.0.0-beta/";
+        String baseUrl = "https://github.com/shyim/RTranslator/releases/download/hy-mt3-1.8b-int8/";
         return new DownloadGroupInfo(new DownloadInfo[]{
                 new DownloadInfo(
-                        "HY-MT.zip",
-                        baseUrl + "HY-MT.zip",
+                        "HY-MT3.zip",
+                        baseUrl + "HY-MT3.zip",
                         downloadFolder + "/Translation/",
-                        1790000,
+                        1879378,
                         true,
                         true)
         });

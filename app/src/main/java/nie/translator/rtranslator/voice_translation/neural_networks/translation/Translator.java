@@ -233,11 +233,11 @@ public class Translator extends NeuralNetworkApi {
             }
         }else {  //hy-mt
             if(Global.USE_EXTERNAL_MEMORY_FOR_RESOURCES) {
-                String basePath = Environment.getExternalStorageDirectory().getPath() + "/models" + "/Translation/HY-MT";
+                String basePath = Environment.getExternalStorageDirectory().getPath() + "/models" + "/Translation/HY-MT3";
                 decoderPath = basePath + "/model_int8_final.onnx";
                 vocabPath = basePath + "/tokenizer.json";
             }else{
-                String basePath = global.getFilesDir().getPath() + "/Translation/HY-MT";
+                String basePath = global.getFilesDir().getPath() + "/Translation/HY-MT3";
                 decoderPath = basePath + "/model_int8_final.onnx";
                 vocabPath = basePath + "/tokenizer.json";
             }
