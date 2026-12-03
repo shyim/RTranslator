@@ -211,7 +211,7 @@
     <string name="description_permission_walkietalkie">To use WalkieTalkie mode, allow RTranslator to access your microphone.</string>
     <string name="description_permission_conversation">To translate your voice in Conversation mode, allow RTranslator to access your microphone. If you don\'t grant this permission, the mode will still work, but you will only be able to send text messages or receive and play translations.</string>
     <string name="description_model_mozilla">Mono language lightweight models created by Mozilla; they have a similar quality to 2024\'s Google Translate. \n\nModel: Mozilla 16-60M fp32</string>
-    <string name="description_model_hy">Middleweight model created by Tencent; it has the best quality, better than Google Translate, comparable to Deepseek v3 and Gemini 3.0. \n\nModel: HY-MT-1.5 1.8B int8</string>
+    <string name="description_model_hy">Middleweight model created by Tencent. Hy-MT3 supports 102 languages. \n\nModel: Hy-MT3-1.8B int8</string>
     <string name="description_model_madlad">Heavy model created by Google; it has a quality in-between the Mozilla and HY-MT models but supports 400 languages. \n\nModel: Madlad 3B int4</string>
     <string name="description_mozilla_voice">Use peformance models (Mozilla) for WalkieTalkie and Conversation modes to reduce latency in Real-Time translation modes, but with worse quality.</string>
     <string name="description_whisper_ram_reduction">Reduce RAM consumption of Whisper model from 900MB to 500MB, but reduces its execution speed by 24%.</string>

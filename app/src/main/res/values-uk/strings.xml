@@ -191,7 +191,7 @@
     <string name="description_permission_walkietalkie">Щоб використовувати режим WalkieTalkie, надайте RTranslator доступ до мікрофона.</string>
     <string name="description_permission_conversation">Щоб перекладати ваш голос у режимі Розмова, надайте RTranslator доступ до мікрофона. Якщо ви не надасте цей дозвіл, режим усе одно працюватиме, але ви зможете лише надсилати текстові повідомлення або отримувати та відтворювати переклади.</string>
     <string name="description_model_mozilla">Одномовні полегшені моделі від Mozilla; їхня якість подібна до Google Translate 2024 року. \n\nМодель: Mozilla 16-60M fp32</string>
-    <string name="description_model_hy">Модель середнього розміру від Tencent; має найкращу якість — кращу за Google Translate, порівнянну з Deepseek v3 і Gemini 3.0. \n\nМодель: HY-MT-1.5 1.8B int8</string>
+    <string name="description_model_hy">Модель середнього розміру від Tencent. Hy-MT3 підтримує 102 мови. \n\nМодель: Hy-MT3-1.8B int8</string>
     <string name="description_model_madlad">Важка модель від Google; її якість — між моделями Mozilla та HY-MT, але вона підтримує 400 мов. \n\nМодель: Madlad 3B int4</string>
     <string name="description_mozilla_voice">Використовувати моделі продуктивності (Mozilla) для режимів WalkieTalkie і Розмова, щоб зменшити затримку в режимах перекладу в реальному часі, але з гіршою якістю.</string>
     <string name="description_whisper_ram_reduction">Зменшує споживання ОЗП моделлю Whisper з 900 МБ до 500 МБ, але знижує швидкість її роботи на 24%.</string>
