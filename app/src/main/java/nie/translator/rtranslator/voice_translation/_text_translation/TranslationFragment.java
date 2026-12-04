@@ -92,6 +92,7 @@ public class TranslationFragment extends Fragment {
     private FloatingActionButton copyOutputButton;
     private FloatingActionButton fullScreenOutputButton;
     private FloatingActionButton cancelTextButton;
+    private FloatingActionButton cameraButton;
     private FloatingActionButton ttsInputButton;
     private FloatingActionButton ttsOutputButton;
     private LinearLayout mainContainer;
@@ -171,6 +172,7 @@ public class TranslationFragment extends Fragment {
         copyOutputButton = view.findViewById(R.id.copyButtonOutput);
         fullScreenOutputButton = view.findViewById(R.id.fullscreenButtonOutput);
         cancelTextButton = view.findViewById(R.id.cancelButtonInput);
+        cameraButton = view.findViewById(R.id.cameraButton);
         ttsInputButton = view.findViewById(R.id.tts_button);
         ttsOutputButton = view.findViewById(R.id.ttsButtonOutput);
         mainContainer = view.findViewById(R.id.mainContainer);
@@ -352,6 +354,16 @@ public class TranslationFragment extends Fragment {
                 global.getTranslator().resetLastOutput();
             }
         });
+        cameraButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (global.getTranslator() == null) {
+                    Toast.makeText(activity, R.string.translator_not_ready, Toast.LENGTH_SHORT).show();
+                    return;
+                }
+                startActivity(new Intent(activity, CameraTranslationActivity.class));
+            }
+        });
         fullScreenOutputButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -395,6 +407,7 @@ public class TranslationFragment extends Fragment {
                     if(animationInput != null) {
                         animationInput.cancel();
                     }
+                    cameraButton.setVisibility(s.toString().isEmpty() ? View.VISIBLE : View.GONE);
                     if(!s.toString().isEmpty()) {
                         animationInput = animator.animateInputAppearance(activity, ttsInputButton, copyInputButton, cancelTextButton, new CustomAnimator.Listener() {
                             @Override

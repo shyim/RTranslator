@@ -152,11 +152,14 @@ public class Tokenizer {
                 tgtLangEnName = tgtLangInfo.enName;
                 tgtLangZhName = tgtLangInfo.zhName;
             }
+            // Hy-MT3 default translation instruction. Chinese prompts (simplified or traditional source)
+            // use the Chinese language name; every other source uses the English name.
+            // https://huggingface.co/tencent/Hy-MT3-1.8B
             String prompt;
-            if(srcLanguage.equals("zh")) {
+            if(srcLanguage.equals("zh") || srcLanguage.startsWith("zh-")) {
                 prompt = "<｜hy_begin▁of▁sentence｜><｜hy_User｜>将以下文本翻译为"+tgtLangZhName+"，注意只需要输出翻译后的结果，不要额外解释：\n\n"+text+"<｜hy_Assistant｜>";
             } else {
-                prompt = "<｜hy_begin▁of▁sentence｜><｜hy_User｜>Translate the following segment into "+tgtLangEnName+", without additional explanation.\n\n"+text+"<｜hy_Assistant｜>";
+                prompt = "<｜hy_begin▁of▁sentence｜><｜hy_User｜>Translate the following text into "+tgtLangEnName+". Note that you should only output the translated result without any additional explanation.\n\n"+text+"<｜hy_Assistant｜>";
             }
             Encoding result = hfTokenizer.encode(new String[]{excludePrompt ? text : prompt}, false, false);
 

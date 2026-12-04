@@ -190,7 +190,7 @@
     <string name="description_permission_walkietalkie">要使用 WalkieTalkie 模式，请允许 RTranslator 访问您的麦克风。</string>
     <string name="description_permission_conversation">要在对话模式中翻译您的语音，请允许 RTranslator 访问您的麦克风。若不授予此权限，该模式仍可使用，但您只能发送文字消息或接收并播放翻译。</string>
     <string name="description_model_mozilla">由 Mozilla 开发的单语言轻量模型，质量与 2024 年的 Google 翻译相当。\n\n模型：Mozilla 16-60M fp32</string>
-    <string name="description_model_hy">由腾讯开发的中等规模模型，质量最佳，优于 Google 翻译，可与 Deepseek v3 和 Gemini 3.0 相媲美。\n\n模型：HY-MT-1.5 1.8B int8</string>
+    <string name="description_model_hy">由腾讯开发的中等规模模型。Hy-MT3 支持 102 种语言。\n\n模型：Hy-MT3-1.8B int8</string>
     <string name="description_model_madlad">由 Google 开发的大型模型，质量介于 Mozilla 与 HY-MT 模型之间，但支持 400 种语言。\n\n模型：Madlad 3B int4</string>
     <string name="description_mozilla_voice">在 WalkieTalkie 和对话模式下使用性能模型（Mozilla），以降低实时翻译模式的延迟，但质量较差。</string>
     <string name="description_whisper_ram_reduction">将 Whisper 模型的内存占用从 900MB 降至 500MB，但运行速度会降低 24%。</string>

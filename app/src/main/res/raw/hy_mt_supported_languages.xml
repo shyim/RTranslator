@@ -13,13 +13,66 @@
     * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     * See the License for the specific language governing permissions and
     * limitations under the License.
+    *
+    * Names are the Hy-MT3 prompt names (English prompt uses en_name, Chinese prompt uses zh_name).
+    * Codes must round-trip through CustomLocale.getCode(), so script variants use an upper-case country tag.
     *-->
 
 <languages>
     <language>
+        <code>af</code>
+        <en_name>Afrikaans</en_name>
+        <zh_name>南非荷兰语</zh_name>
+    </language>
+    <language>
+        <code>sq</code>
+        <en_name>Albanian</en_name>
+        <zh_name>阿尔巴尼亚语</zh_name>
+    </language>
+    <language>
+        <code>am</code>
+        <en_name>Amharic</en_name>
+        <zh_name>阿姆哈拉语</zh_name>
+    </language>
+    <language>
         <code>ar</code>
         <en_name>Arabic</en_name>
         <zh_name>阿拉伯语</zh_name>
+    </language>
+    <language>
+        <code>kk</code>
+        <en_name>Arabic Kazakh</en_name>
+        <zh_name>阿拉伯字母哈萨克语</zh_name>
+    </language>
+    <language>
+        <code>hy</code>
+        <en_name>Armenian</en_name>
+        <zh_name>亚美尼亚语</zh_name>
+    </language>
+    <language>
+        <code>as</code>
+        <en_name>Assamese</en_name>
+        <zh_name>阿萨姆语</zh_name>
+    </language>
+    <language>
+        <code>az</code>
+        <en_name>Azerbaijani</en_name>
+        <zh_name>阿塞拜疆语</zh_name>
+    </language>
+    <language>
+        <code>ba</code>
+        <en_name>Bashkir</en_name>
+        <zh_name>巴什基尔语</zh_name>
+    </language>
+    <language>
+        <code>eu</code>
+        <en_name>Basque</en_name>
+        <zh_name>巴斯克语</zh_name>
+    </language>
+    <language>
+        <code>be</code>
+        <en_name>Belarusian</en_name>
+        <zh_name>白俄罗斯语</zh_name>
     </language>
     <language>
         <code>bn</code>
@@ -27,14 +80,34 @@
         <zh_name>孟加拉语</zh_name>
     </language>
     <language>
+        <code>bg</code>
+        <en_name>Bulgarian</en_name>
+        <zh_name>保加利亚语</zh_name>
+    </language>
+    <language>
         <code>my</code>
         <en_name>Burmese</en_name>
         <zh_name>缅甸语</zh_name>
     </language>
     <language>
-        <code>yue</code>   <!-- todo: implement a management of this -->
+        <code>yue</code>
         <en_name>Cantonese</en_name>
         <zh_name>粤语</zh_name>
+    </language>
+    <language>
+        <code>ca</code>
+        <en_name>Catalan</en_name>
+        <zh_name>加泰罗尼亚语</zh_name>
+    </language>
+    <language>
+        <code>ceb</code>
+        <en_name>Cebuano</en_name>
+        <zh_name>宿务语</zh_name>
+    </language>
+    <language>
+        <code>ckb</code>
+        <en_name>Central Kurdish</en_name>
+        <zh_name>中库尔德语</zh_name>
     </language>
     <language>
         <code>zh</code>
@@ -42,9 +115,29 @@
         <zh_name>中文</zh_name>
     </language>
     <language>
+        <code>hr</code>
+        <en_name>Croatian</en_name>
+        <zh_name>克罗地亚语</zh_name>
+    </language>
+    <language>
+        <code>kk-CYRL</code>
+        <en_name>Cyrillic Kazakh</en_name>
+        <zh_name>西里尔哈萨克语</zh_name>
+    </language>
+    <language>
+        <code>mn-CYRL</code>
+        <en_name>Cyrillic Mongolian</en_name>
+        <zh_name>西里尔蒙古语</zh_name>
+    </language>
+    <language>
         <code>cs</code>
         <en_name>Czech</en_name>
         <zh_name>捷克语</zh_name>
+    </language>
+    <language>
+        <code>da</code>
+        <en_name>Danish</en_name>
+        <zh_name>丹麦语</zh_name>
     </language>
     <language>
         <code>nl</code>
@@ -57,9 +150,24 @@
         <zh_name>英语</zh_name>
     </language>
     <language>
+        <code>eo</code>
+        <en_name>Esperanto</en_name>
+        <zh_name>世界语</zh_name>
+    </language>
+    <language>
+        <code>et</code>
+        <en_name>Estonian</en_name>
+        <zh_name>爱沙尼亚语</zh_name>
+    </language>
+    <language>
         <code>tl</code>
         <en_name>Filipino</en_name>
         <zh_name>菲律宾语</zh_name>
+    </language>
+    <language>
+        <code>fi</code>
+        <en_name>Finnish</en_name>
+        <zh_name>芬兰语</zh_name>
     </language>
     <language>
         <code>fr</code>
@@ -67,14 +175,34 @@
         <zh_name>法语</zh_name>
     </language>
     <language>
+        <code>gl</code>
+        <en_name>Galician</en_name>
+        <zh_name>加利西亚语</zh_name>
+    </language>
+    <language>
+        <code>ka</code>
+        <en_name>Georgian</en_name>
+        <zh_name>格鲁吉亚语</zh_name>
+    </language>
+    <language>
         <code>de</code>
         <en_name>German</en_name>
         <zh_name>德语</zh_name>
     </language>
     <language>
+        <code>el</code>
+        <en_name>Greek</en_name>
+        <zh_name>希腊语</zh_name>
+    </language>
+    <language>
         <code>gu</code>
         <en_name>Gujarati</en_name>
         <zh_name>古吉拉特语</zh_name>
+    </language>
+    <language>
+        <code>ht</code>
+        <en_name>Haitian Creole</en_name>
+        <zh_name>海地克里奥尔语</zh_name>
     </language>
     <language>
         <code>he</code>
@@ -87,9 +215,24 @@
         <zh_name>印地语</zh_name>
     </language>
     <language>
+        <code>hu</code>
+        <en_name>Hungarian</en_name>
+        <zh_name>匈牙利语</zh_name>
+    </language>
+    <language>
+        <code>is</code>
+        <en_name>Icelandic</en_name>
+        <zh_name>冰岛语</zh_name>
+    </language>
+    <language>
         <code>id</code>
         <en_name>Indonesian</en_name>
         <zh_name>印尼语</zh_name>
+    </language>
+    <language>
+        <code>ga</code>
+        <en_name>Irish</en_name>
+        <zh_name>爱尔兰语</zh_name>
     </language>
     <language>
         <code>it</code>
@@ -102,9 +245,14 @@
         <zh_name>日语</zh_name>
     </language>
     <language>
-        <code>kk</code>
-        <en_name>Kazakh</en_name>
-        <zh_name>哈萨克语</zh_name>
+        <code>jv</code>
+        <en_name>Javanese</en_name>
+        <zh_name>爪哇语</zh_name>
+    </language>
+    <language>
+        <code>kn</code>
+        <en_name>Kannada</en_name>
+        <zh_name>卡纳达语</zh_name>
     </language>
     <language>
         <code>km</code>
@@ -117,9 +265,59 @@
         <zh_name>韩语</zh_name>
     </language>
     <language>
+        <code>ku</code>
+        <en_name>Kurdish</en_name>
+        <zh_name>库尔德语</zh_name>
+    </language>
+    <language>
+        <code>ky</code>
+        <en_name>Kyrgyz</en_name>
+        <zh_name>吉尔吉斯语</zh_name>
+    </language>
+    <language>
+        <code>lo</code>
+        <en_name>Lao</en_name>
+        <zh_name>老挝语</zh_name>
+    </language>
+    <language>
+        <code>lv</code>
+        <en_name>Latvian</en_name>
+        <zh_name>拉脱维亚语</zh_name>
+    </language>
+    <language>
+        <code>lt</code>
+        <en_name>Lithuanian</en_name>
+        <zh_name>立陶宛语</zh_name>
+    </language>
+    <language>
+        <code>lb</code>
+        <en_name>Luxembourgish</en_name>
+        <zh_name>卢森堡语</zh_name>
+    </language>
+    <language>
+        <code>mk</code>
+        <en_name>Macedonian</en_name>
+        <zh_name>马其顿语</zh_name>
+    </language>
+    <language>
+        <code>mg</code>
+        <en_name>Malagasy</en_name>
+        <zh_name>马达加斯加语</zh_name>
+    </language>
+    <language>
         <code>ms</code>
         <en_name>Malay</en_name>
         <zh_name>马来语</zh_name>
+    </language>
+    <language>
+        <code>ml</code>
+        <en_name>Malayalam</en_name>
+        <zh_name>马拉雅拉姆语</zh_name>
+    </language>
+    <language>
+        <code>mt</code>
+        <en_name>Maltese</en_name>
+        <zh_name>马耳他语</zh_name>
     </language>
     <language>
         <code>mr</code>
@@ -127,9 +325,29 @@
         <zh_name>马拉地语</zh_name>
     </language>
     <language>
-        <code>mn</code>
-        <en_name>Mongolian</en_name>
-        <zh_name>蒙古语</zh_name>
+        <code>ne</code>
+        <en_name>Nepali</en_name>
+        <zh_name>尼泊尔语</zh_name>
+    </language>
+    <language>
+        <code>nb</code>
+        <en_name>Norwegian</en_name>
+        <zh_name>挪威语</zh_name>
+    </language>
+    <language>
+        <code>nn</code>
+        <en_name>Norwegian Nynorsk</en_name>
+        <zh_name>新挪威语</zh_name>
+    </language>
+    <language>
+        <code>or</code>
+        <en_name>Odia</en_name>
+        <zh_name>奥里亚语</zh_name>
+    </language>
+    <language>
+        <code>ps</code>
+        <en_name>Pashto</en_name>
+        <zh_name>普什图语</zh_name>
     </language>
     <language>
         <code>fa</code>
@@ -147,9 +365,59 @@
         <zh_name>葡萄牙语</zh_name>
     </language>
     <language>
+        <code>pa</code>
+        <en_name>Punjabi</en_name>
+        <zh_name>旁遮普语</zh_name>
+    </language>
+    <language>
+        <code>ro</code>
+        <en_name>Romanian</en_name>
+        <zh_name>罗马尼亚语</zh_name>
+    </language>
+    <language>
         <code>ru</code>
         <en_name>Russian</en_name>
         <zh_name>俄语</zh_name>
+    </language>
+    <language>
+        <code>sa</code>
+        <en_name>Sanskrit</en_name>
+        <zh_name>梵语</zh_name>
+    </language>
+    <language>
+        <code>gd</code>
+        <en_name>Scottish Gaelic</en_name>
+        <zh_name>苏格兰盖尔语</zh_name>
+    </language>
+    <language>
+        <code>sr</code>
+        <en_name>Serbian</en_name>
+        <zh_name>塞尔维亚语</zh_name>
+    </language>
+    <language>
+        <code>sd</code>
+        <en_name>Sindhi</en_name>
+        <zh_name>信德语</zh_name>
+    </language>
+    <language>
+        <code>si</code>
+        <en_name>Sinhala</en_name>
+        <zh_name>僧伽罗语</zh_name>
+    </language>
+    <language>
+        <code>sk</code>
+        <en_name>Slovak</en_name>
+        <zh_name>斯洛伐克语</zh_name>
+    </language>
+    <language>
+        <code>sl</code>
+        <en_name>Slovenian</en_name>
+        <zh_name>斯洛文尼亚语</zh_name>
+    </language>
+    <language>
+        <code>so</code>
+        <en_name>Somali</en_name>
+        <zh_name>索马里语</zh_name>
     </language>
     <language>
         <code>es</code>
@@ -157,9 +425,34 @@
         <zh_name>西班牙语</zh_name>
     </language>
     <language>
+        <code>su</code>
+        <en_name>Sundanese</en_name>
+        <zh_name>巽他语</zh_name>
+    </language>
+    <language>
+        <code>sw</code>
+        <en_name>Swahili</en_name>
+        <zh_name>斯瓦希里语</zh_name>
+    </language>
+    <language>
+        <code>sv</code>
+        <en_name>Swedish</en_name>
+        <zh_name>瑞典语</zh_name>
+    </language>
+    <language>
+        <code>tg</code>
+        <en_name>Tajik</en_name>
+        <zh_name>塔吉克语</zh_name>
+    </language>
+    <language>
         <code>ta</code>
         <en_name>Tamil</en_name>
         <zh_name>泰米尔语</zh_name>
+    </language>
+    <language>
+        <code>tt</code>
+        <en_name>Tatar</en_name>
+        <zh_name>鞑靼语</zh_name>
     </language>
     <language>
         <code>te</code>
@@ -182,9 +475,19 @@
         <zh_name>繁体中文</zh_name>
     </language>
     <language>
+        <code>mn</code>
+        <en_name>Traditional Mongolian</en_name>
+        <zh_name>传统蒙古语</zh_name>
+    </language>
+    <language>
         <code>tr</code>
         <en_name>Turkish</en_name>
         <zh_name>土耳其语</zh_name>
+    </language>
+    <language>
+        <code>tk</code>
+        <en_name>Turkmen</en_name>
+        <zh_name>土库曼语</zh_name>
     </language>
     <language>
         <code>uk</code>
@@ -202,8 +505,28 @@
         <zh_name>维吾尔语</zh_name>
     </language>
     <language>
+        <code>uz</code>
+        <en_name>Uzbek</en_name>
+        <zh_name>乌兹别克语</zh_name>
+    </language>
+    <language>
         <code>vi</code>
         <en_name>Vietnamese</en_name>
         <zh_name>越南语</zh_name>
+    </language>
+    <language>
+        <code>war</code>
+        <en_name>Waray</en_name>
+        <zh_name>瓦瑞语</zh_name>
+    </language>
+    <language>
+        <code>cy</code>
+        <en_name>Welsh</en_name>
+        <zh_name>威尔士语</zh_name>
+    </language>
+    <language>
+        <code>yi</code>
+        <en_name>Yiddish</en_name>
+        <zh_name>意第绪语</zh_name>
     </language>
 </languages>

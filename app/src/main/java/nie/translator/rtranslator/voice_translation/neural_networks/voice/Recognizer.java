@@ -627,12 +627,27 @@ public class Recognizer extends NeuralNetworkApi {
     }
 
     public int getLanguageID(String language){
+        int id = findLanguageID(language);
+        // Script variants such as zh-HANT, kk-CYRL and mn-CYRL are distinct for Hy-MT3 prompts,
+        // but Whisper only has the base language.
+        if (id == -1 && language != null) {
+            int separator = language.indexOf('-');
+            if (separator > 0) {
+                id = findLanguageID(language.substring(0, separator));
+            }
+        }
+        if (id == -1) {
+            Log.e("error", "Error Converting Language code " + language + " to Whisper code");
+        }
+        return id;
+    }
+
+    private int findLanguageID(String language) {
         for (int i = 0; i < LANGUAGES.length; i++) {
             if (LANGUAGES[i].equals(language)) {
                 return START_TOKEN_ID + i + 1;
             }
         }
-        Log.e("error", "Error Converting Language code " + language + " to Whisper code");
         return -1;
     }
 

@@ -120,7 +120,12 @@ public class CustomLocale implements Comparable<CustomLocale>, Serializable {
          * is called for operations regarding a lot of languages (> 400), for example in the languages list dialogs.
          */
         if (cachedIso3Language == null) {
-            cachedIso3Language = locale.getISO3Language();
+            try {
+                cachedIso3Language = locale.getISO3Language();
+            } catch (MissingResourceException e) {
+                // Some Hy-MT3 language codes (for example ceb, war, ckb) have no ISO 639-2 entry on older Android releases.
+                cachedIso3Language = locale.getLanguage();
+            }
         }
         return cachedIso3Language;
     }
