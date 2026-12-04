@@ -308,6 +308,26 @@
                             app:tint="?attr/colorTextLevel3" />
 
                         <com.google.android.material.floatingactionbutton.FloatingActionButton
+                            android:id="@+id/cameraButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="8dp"
+                            android:layout_marginBottom="4dp"
+                            android:backgroundTint="?attr/colorBackgroundLite"
+                            android:contentDescription="@string/description_camera_translate"
+                            android:src="@drawable/camera_icon"
+                            app:borderWidth="0dp"
+                            app:elevation="0dp"
+                            app:fabSize="mini"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/multiAutoCompleteTextView"
+                            app:layout_constraintVertical_bias="1.0"
+                            app:maxImageSize="24dp"
+                            app:rippleColor="#12000000"
+                            app:tint="?attr/colorPrimaryStrong" />
+
+                        <com.google.android.material.floatingactionbutton.FloatingActionButton
                             android:id="@+id/copyButtonInput"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"

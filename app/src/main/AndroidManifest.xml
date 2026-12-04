@@ -44,6 +44,8 @@
     <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />-->
 
     <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
 
     <application
         android:name="nie.translator.rtranslator.Global"
@@ -94,6 +96,11 @@
         <activity android:name="nie.translator.rtranslator.tools.ImageActivity"
             android:exported="true"
             android:launchMode="singleTask" />
+        <activity
+            android:name="nie.translator.rtranslator.voice_translation._text_translation.CameraTranslationActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:screenOrientation="portrait" />
         <activity
             android:name="nie.translator.rtranslator.voice_translation.FullScreenTextActivity"
             android:theme="@style/Theme.RTranslator.FullScreen"

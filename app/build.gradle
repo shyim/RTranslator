@@ -159,6 +159,14 @@ dependencies {
     //ONNX Runtime
     implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.30.0'  //latest.release
     implementation 'com.microsoft.onnxruntime:onnxruntime-extensions-android:0.13.0'   //latest.release
+    // Camera translation. Tesseract is on-device and open source; CameraX is the camera preview.
+    implementation 'androidx.activity:activity:1.9.3'
+    def camerax_version = '1.4.2'
+    implementation "androidx.camera:camera-core:$camerax_version"
+    implementation "androidx.camera:camera-camera2:$camerax_version"
+    implementation "androidx.camera:camera-lifecycle:$camerax_version"
+    implementation "androidx.camera:camera-view:$camerax_version"
+    implementation 'cz.adaptech.tesseract4android:tesseract4android:4.9.0'
     //JWS parser
     implementation group: 'com.nimbusds', name: 'nimbus-jose-jwt', version: '5.1'
     implementation files('libs/sqlite4java-android-release.aar')

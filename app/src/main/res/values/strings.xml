@@ -248,5 +248,17 @@
     <string name="conversation_mode_running" >Conversation mode is running...</string>
     <string name="walkietalkie_mode" >WalkieTalkie</string>
     <string name="walkietalkie_mode_running" >WalkieTalkie mode is running...</string>
+    <string name="description_camera_translate">Translate text from a photo</string>
+    <string name="camera_permission_required">Allow camera access to take a picture, or choose one from the gallery.</string>
+    <string name="reading_picture">Reading the picture…</string>
+    <string name="translating_picture">Translating %1$d/%2$d</string>
+    <string name="downloading_ocr">Downloading text recognition…</string>
+    <string name="no_text_found">No text found in this picture</string>
+    <string name="ocr_failed">Could not read this picture</string>
+    <string name="retake">Retake</string>
+    <string name="gallery">Gallery</string>
+    <string name="picture_translation_ready">Translation ready</string>
+    <string name="translator_not_ready">The translation model is not ready yet.</string>
+    <string name="description_copy_picture_translation">Copy the translation</string>
 
 </resources>
